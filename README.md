@@ -71,3 +71,5 @@ Pass = checked in a browser or measured. Needs review = needs a human decision. 
 - Pass: no invented testimonials, client logos, metrics, prices or certifications
 - Needs review: demo case studies and founder bios must be replaced before launch
 - Pass: no broken internal links or missing assets (checked automatically across all 5 pages)
+
+- 
